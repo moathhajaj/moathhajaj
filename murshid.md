@@ -1,6 +1,6 @@
 # Murshid (مرشد)
 
-**An Arabic–English app for learning, mentorship, and career opportunities.**
+**A platform for learning, mentorship, and opportunities.**
 
 [Founder profile](https://github.com/moathhajaj) ·
 [Engineering brief](https://github.com/moathhajaj/moathhajaj/blob/main/engineering.md) ·
