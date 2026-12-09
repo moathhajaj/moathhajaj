@@ -1,8 +1,8 @@
 # Moath Hajaj
 
-**Founder of Murshid (مرشد) · Amman, Jordan**
+**Founder of Murshid · Amman, Jordan**
 
-I’m building **Murshid**, an Arabic–English mobile app that helps university
+I’m building **Murshid**, a platform that helps university
 students and early-career professionals turn what they learn into a practical
 next step, from booking a session with a mentor to finding a relevant opportunity.
 
@@ -15,8 +15,6 @@ next step, from booking a session with a mentor to finding a relevant opportunit
 - **Mobile app.** Discover and save short-form learning resources, book and
   prepare for mentor sessions, and find communities, events, and opportunities.
 - **Operator console.** Review mentors, moderate content, and curate the catalog.
-- **Arabic and English.** The app supports both languages, including right-to-left
-  layouts for Arabic.
 
 I’ve been building Murshid as a self-funded solo founder since early 2026. I lead
 development of the mobile app and operator console using React Native (Expo),
